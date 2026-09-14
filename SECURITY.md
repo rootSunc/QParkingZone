@@ -26,5 +26,3 @@ Frontend and backend dependency audits are part of CI:
 make audit
 ```
 
-Automated dependency update pull requests are configured through Dependabot.
-
